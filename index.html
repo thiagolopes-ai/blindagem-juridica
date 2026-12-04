@@ -172,6 +172,19 @@ fbq('track','PageView');
 fbq('track','ViewContent',{content_name:'Blindagem Jurídica',value:47,currency:'BRL'});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pay.cakto.com.br"]');if(a){fbq('trackCustom','CliqueComprar',{content_name:'Blindagem Jurídica'});}});
 </script>
+<!-- Repassa a origem do visitante (UTMs, fbclid, sck) para o checkout da Cakto -->
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var origem=new URLSearchParams(window.location.search),repasse=new URLSearchParams();
+  origem.forEach(function(valor,chave){if(/^(utm_|fbclid$|sck$|src$)/.test(chave)){repasse.set(chave,valor);}});
+  if(!repasse.toString()){return;}
+  document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function(link){
+    var url=new URL(link.href);
+    repasse.forEach(function(valor,chave){if(!url.searchParams.has(chave)){url.searchParams.set(chave,valor);}});
+    link.href=url.toString();
+  });
+});
+</script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2725485131203508&ev=PageView&noscript=1"/></noscript>
 <!-- Fim Meta Pixel -->
 </head>
