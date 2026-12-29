@@ -117,6 +117,15 @@
   .step h3{font-size:20px;margin-bottom:8px}
   .step p{color:#3a4557;font-size:16px}
 
+  /* relatos */
+  .relatos h2{font-size:clamp(28px,4vw,40px);text-align:center;margin:12px 0 40px}
+  .rel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+  .rel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px 26px;display:flex;flex-direction:column;gap:20px}
+  .rel blockquote{font-size:17px}
+  .rel figcaption{margin-top:auto;font-size:14px;color:var(--muted)}
+  .rel figcaption b{display:block;font-size:16px;color:var(--ink)}
+  .rel-disc{text-align:center;max-width:620px;margin:24px auto 0}
+
   /* autor */
   .author{background:var(--paper-2)}
   .author-box{display:grid;grid-template-columns:140px 1fr;gap:30px;align-items:center;background:#fff;border-radius:16px;padding:34px;border:1px solid var(--line)}
@@ -342,6 +351,28 @@ document.addEventListener('DOMContentLoaded',function(){
       <div class="step"><h3>2. Instale na sua IA</h3><p>Siga o guia de instalação com imagens, para Claude ou ChatGPT. Não precisa saber programar.</p></div>
       <div class="step"><h3>3. Blinde a peça</h3><p>Antes de protocolar, peça à sua IA para auditar, atacar e checar os documentos. A decisão final é sempre sua.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="relatos" id="relatos">
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center">Quem já testou</p>
+    <h2>O que dizem depois de usar</h2>
+    <div class="rel-grid">
+      <figure class="rel">
+        <blockquote>“O Escudo Anti-Injection não só protege, ele alerta. Ele me forçou a respirar fundo e questionar cada palavra do documento recebido, depois que ele acusou a malandragem do colega advogado. 🛡️”</blockquote>
+        <figcaption><b>Quem testou o kit</b>Bahia</figcaption>
+      </figure>
+      <figure class="rel">
+        <blockquote>“Dei adeus ao rascunho rápido! Uso a IA como meu parceiro estratégico mais rigoroso. A sensação não é só ‘ter feito o trabalho’, mas sim ‘ter feito perfeitamente’. O medo da multa por má-fé diminuiu drasticamente, pois sei que cada citação foi validada em fontes oficiais. É a paz de espírito que eu precisava”</blockquote>
+        <figcaption><b>Quem testou o kit</b>São Paulo</figcaption>
+      </figure>
+      <figure class="rel">
+        <blockquote>“A combinação das três habilidades é um divisor de águas. Em poucas semanas, senti uma redução drástica no tempo gasto em conferência manual, sem jamais abrir mão da segurança. É eficiência com lastro de excelência.”</blockquote>
+        <figcaption><b>Quem testou o kit</b>Interior de São Paulo</figcaption>
+      </figure>
+    </div>
+    <p class="small rel-disc">Relatos enviados por WhatsApp e publicados com autorização, sem o nome a pedido dos autores, que receberam o kit gratuitamente para avaliação.</p>
   </div>
 </section>
 
